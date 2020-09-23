@@ -1,12 +1,12 @@
 = Development toolchain =
 
-I use a '''Makefile''' based workflow.
+I use a <code>Makefile</code> based workflow.
 
 Following commands may be useful:
 
 * start calibre with the plugin in debug mode:
  make runplug
-* just refresh the plugin install 
+* just refresh the plugin install
  make refresh_plugin
 * remove the plugin from calibre
  make remove_plugin
@@ -15,8 +15,8 @@ Following commands may be useful:
 * create the bundle for the plugin:
  make publish/crossref-doi-download.zip
 
-There is a number of scripts for testing in the '''helper/''' folder. 
-These  are for testing and development. 
+There is a number of scripts for testing in the <code>helper/</code> folder.
+These  are for testing and development.
 They will not be bundled with the plugin.
 I start them with:
  calibredebug helper/debug.py
