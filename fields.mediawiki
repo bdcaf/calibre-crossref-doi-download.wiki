@@ -1,0 +1,93 @@
+= fields =
+
+The file <code>helper/crossref_fields.py</code> contains code for unhandled fields.
+
+== Fitting into Calibre columns ==
+* <code>author</code> - into Authors column
+* <code>title</code> - into Title column, with option to prefer <code>short-title</code>
+* <code>publisher</code> - into publisher column
+* <code>issued</code> - into pubdate column
+* <code>container-title</code> - into series column with option to use <code>short-container-title</code>
+* <code>language</code> - into language column
+* <code>DOI</code> - into identifiers column
+* <code>ISBN</code> - into identifiers column
+* <code>volume</code> or <code>issue</code>  - if available into <code>series-index</code>
+* <code>score</code> - as source relevance, not in column
+* <code>abstract</code> - rarely vailable, optionally  store it as comment
+
+== Optionally stored as field in comments ==
+
+The field is a line starting <code>crossref:</code>.
+Currently entries with complicated structure are just dumped as string.
+
+* <code>type</code> - document type, might be useful for bibtex
+* <code>title</code> 
+* <code>short-title</code> 
+* <code>subtitle</code> 
+* <code>publisher</code> 
+* <code>publisher-location</code>  - undocumented, but seems simple string
+* <code>article-number</code>  - undocumented
+* <code>issued</code> 
+* <code>container-title</code> - as <code>journal</code>
+* <code>short-container-title</code> - as <code>short-journal</code>
+* <code>edition-number</code>  - not documented
+* <code>volume</code> 
+* <code>issue</code> 
+* <code>page</code> 
+* <code>DOI</code> 
+* <code>ISBN</code> 
+* <code>ISSN</code> 
+* <code>language</code> 
+* <code>published-print</code> 
+* <code>published-online</code> 
+* <code>funder</code> 
+* <code>editor</code> 
+* <code>event</code> 
+* <code>journal-issue</code>  - undocumented
+* <code>funder</code> 
+* <code>chair</code>  
+* <code>alternative-id</code>  
+* <code>institution</code>  - undocumented
+* <code>degree</code>  - undocumented
+* <code>archive</code>  - undocumented
+* <code>standards-body</code>  - undocumented
+
+== not stored ==
+I doubt it will ever make sense to store those:
+
+=== potentially interesting ===
+but doesn't fit into calibre
+* <code>original-title</code> - rarely available, doubt an option to use this will be relevant
+* <code>reference</code> -  list of reverences made,
+* <code>relation</code> -  usually empty, could have been interesting
+ 
+=== irrelevant extra data ===
+* <code>URL</code> -  provided by calibre doi functionality
+* <code>is-referenced-by-count</code> -  depreciated through references_-count
+* <code>isbn-type</code> -  multiple ISBNs by type - not sure if storing them makes sense
+* <code>issn-type</code> -  multiple ISSNs by type - not sure if storing them makes sense
+* <code>license</code> -   so far have only seen licenses for data-mining/text-only content
+* <code>prefix</code> -  not needed
+* <code>reference-count</code> -  depreciated through references-count
+* <code>references-count</code> -  only makes sense when reference is stored
+ 
+=== Peer review stuff ===
+* <code>assertion</code> -  peer review related, not sure how to use
+* <code>review</code> -  peer review related, not sure how to use
+
+=== Crossref specific ===
+* <code>accepted</code> -  crossref specific
+* <code>alternative-id</code> -  not enough info to make sense of
+* <code>approved</code> - crossref specific
+* <code>assertion</code> -  crossref specific
+* <code>content-created</code> -  crossref specific
+* <code>content-domain</code> -  crossref specific
+* <code>content-updated</code> -  crossref specific
+* <code>created</code> -  crossref specific
+* <code>deposited</code> -  crossref specific
+* <code>indexed</code> -  crossref specific
+* <code>member</code> -  crossref specific
+* <code>posted</code> -  crossref specific
+* <code>source</code> -  currently always crossref
+* <code>subtype</code> - crossref specific
+* <code>update-policy</code> -  crossref specific

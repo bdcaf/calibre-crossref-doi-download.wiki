@@ -11,7 +11,7 @@ I keep experiencing following issues with the API:
 * Many of my queries go frustratingly slow or time out.
 * The query results also hold some fields not documented in [https://github.com/Crossref/rest-api-doc/blob/master/api_format.md api format documentation].
 *  I keep receiving <code>503 Service unavailable</code> responses.
- 
+
 
 == Interesting facts ==
 Relevant points were:

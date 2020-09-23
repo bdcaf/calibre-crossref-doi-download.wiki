@@ -1,4 +1,6 @@
 Welcome to the calibre-crossref-doi-download wiki!
 
-[[Development toolchain]]
-[[crossref|Crossref Documentation]]
+* [[Development toolchain]]
+* [[crossref|Crossref Documentation]]
+* [[fields|Mapped Fields]]
+
