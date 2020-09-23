@@ -1,0 +1,31 @@
+= Crossref Documentation =
+
+The REST API is described in [https://github.com/CrossRef/rest-api-doc].
+
+There is a textfile describing the metadata format:
+[https://github.com/CrossRef/rest-api-doc/blob/master/api_format.md]
+This is useful, but I encounter results containing fields not described in this document.
+
+
+I keep experiencing following issues with the API:
+ - Many of my queries go frustratingly slow or time out.
+ - The query results also hold some fields not documented in [api format documentation](https://github.com/Crossref/rest-api-doc/blob/master/api_format.md).
+ -  I keep receiving `503 Service unavailable` responses.
+ 
+
+== Interesting facts ==
+Relevant fields were:
+ - There is a [service status page](http://status.crossref.org/)
+ - They have "polite servers" that require one to provide a contact email.
+ - They ramble about needing this for reliable service.
+
+The whole idea that requiring to submit an email address to improve the service seems suspicious.
+I mean it's easy enough to automatically generate one - so spammers won't be limited, but as real person I'd fear my address might get abused.
+I also think that such search requests contain sensitive information, so I definitely would not want that to be linked by default with a personal identification.
+For the same reason I don't intend setting a user agent for such requests.
+
+Currently I submit my requests manually - usually spaced few minutes apart.
+I manage to get one response after about a minute, with some 503 errors mixed in.
+I don't see how this would justify any blocking.
+The only reason I can imagine is they are sending all anonymous requests into a tar pit.
+With this response time it is all but useless for my intended application to retrieve DOIs for dozen or even 100s of references.
