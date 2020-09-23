@@ -1,6 +1,13 @@
 = Crossref Result Fields =
 
-The file <code>helper/crossref_fields.py</code> contains code for unhandled fields.
+
+There is an offial list at the [https://github.com/Crossref/rest-api-doc/blob/master/api_format.md api format documentation]. 
+
+The file <code>helper/crossref_fields.py</code> contains code to check unhandled fields.
+
+I have looked through my references and around 300 random ones - and so far these were discovered.
+A few new ones appeared, I annotate them as undocumented.
+Many of the documented did not appear in my test requests.
 
 == Fitting into Calibre columns ==
 * <code>author</code> - into Authors column
@@ -76,6 +83,8 @@ but doesn't fit into calibre
 * <code>review</code> -  peer review related, not sure how to use
 
 === Crossref specific ===
+Probably irrelevant for the user.
+
 * <code>accepted</code> -  crossref specific
 * <code>alternative-id</code> -  not enough info to make sense of
 * <code>approved</code> - crossref specific

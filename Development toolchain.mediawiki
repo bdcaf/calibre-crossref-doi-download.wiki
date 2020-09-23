@@ -16,7 +16,10 @@ Following commands may be useful:
  make publish/crossref-doi-download.zip
 
 There is a number of scripts for testing in the <code>helper/</code> folder.
-These  are for testing and development.
+These are for testing and development.
 They will not be bundled with the plugin.
-I start them with:
+I start them with e.g.:
  calibredebug helper/debug.py
+ 
+Note these scripts are not intended for users. They contain snippets for quick tests and code I experiment with.
+In the future I plan to place unit tests along them.
