@@ -20,6 +20,7 @@ Many of the documented did not appear in my test requests.
 * <code>ISBN</code> - into identifiers column
 * <code>volume</code> or <code>issue</code>  - if available into <code>series-index</code>
 * <code>score</code> - as source relevance, not in column
+* <code>subject</code> - list of subjects, optinally store as tags
 * <code>abstract</code> - rarely vailable, optionally  store it as comment
 
 == Optionally stored as field in comments ==
