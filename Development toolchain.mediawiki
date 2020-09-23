@@ -4,4 +4,5 @@ I use a '''Makefile''' based workflow.
 
 Following commands may be useful:
 
- - '''publish/crossref-doi-download.zip''' creates the bundle for the plugin
+* create the bundle for the plugin:
+ make publish/crossref-doi-download.zip
