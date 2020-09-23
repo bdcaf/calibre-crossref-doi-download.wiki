@@ -8,16 +8,16 @@ This is useful, but I encounter results containing fields not described in this 
 
 
 I keep experiencing following issues with the API:
- - Many of my queries go frustratingly slow or time out.
- - The query results also hold some fields not documented in [api format documentation](https://github.com/Crossref/rest-api-doc/blob/master/api_format.md).
- -  I keep receiving `503 Service unavailable` responses.
+* Many of my queries go frustratingly slow or time out.
+* The query results also hold some fields not documented in [https://github.com/Crossref/rest-api-doc/blob/master/api_format.md api format documentation].
+*  I keep receiving `503 Service unavailable` responses.
  
 
 == Interesting facts ==
-Relevant fields were:
- - There is a [service status page](http://status.crossref.org/)
- - They have "polite servers" that require one to provide a contact email.
- - They ramble about needing this for reliable service.
+Relevant points were:
+* There is a [http://status.crossref.org/ service status page]
+* They have "polite servers" that require one to provide a contact email.
+* They ramble about needing this for reliable service.
 
 The whole idea that requiring to submit an email address to improve the service seems suspicious.
 I mean it's easy enough to automatically generate one - so spammers won't be limited, but as real person I'd fear my address might get abused.
