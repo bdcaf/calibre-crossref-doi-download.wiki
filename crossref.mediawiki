@@ -3,14 +3,14 @@
 The REST API is described in [https://github.com/CrossRef/rest-api-doc].
 
 There is a textfile describing the metadata format:
-[https://github.com/CrossRef/rest-api-doc/blob/master/api_format.md]
+[https://github.com/CrossRef/rest-api-doc/blob/master/api_format.md].
 This is useful, but I encounter results containing fields not described in this document.
 
 
 I keep experiencing following issues with the API:
 * Many of my queries go frustratingly slow or time out.
 * The query results also hold some fields not documented in [https://github.com/Crossref/rest-api-doc/blob/master/api_format.md api format documentation].
-*  I keep receiving `503 Service unavailable` responses.
+*  I keep receiving {{code|503 Service unavailable}} responses.
  
 
 == Interesting facts ==
