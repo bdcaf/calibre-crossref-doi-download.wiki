@@ -1,4 +1,4 @@
-= fields =
+= Crossref Result Fields =
 
 The file <code>helper/crossref_fields.py</code> contains code for unhandled fields.
 
@@ -58,7 +58,7 @@ I doubt it will ever make sense to store those:
 === potentially interesting ===
 but doesn't fit into calibre
 * <code>original-title</code> - rarely available, doubt an option to use this will be relevant
-* <code>reference</code> -  list of reverences made,
+* <code>reference</code> -  list of references made, would be interesting to create a list of related works. But calibre would need such a function first.
 * <code>relation</code> -  usually empty, could have been interesting
  
 === irrelevant extra data ===
