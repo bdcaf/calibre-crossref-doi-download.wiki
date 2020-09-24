@@ -101,3 +101,15 @@ Probably irrelevant for the user.
 * <code>source</code> -  currently always crossref
 * <code>subtype</code> - crossref specific
 * <code>update-policy</code> -  crossref specific
+
+== Data types ==
+
+=== Author === 
+Usually I can use the fields <code>family</code> and <code>given</code>. 
+But I encountered:
+* an entry where only an string field <code>name</code> was present (a company).
+* an entry where only an string field <code>family</code> was present (doi: <code>10.1306/83d92019-16c7-11d7-8645000102c1865d</code>).
+
+=== partial date ===
+Should hold year, month, day - with maybe the end missing.
+However I encountered a list of list of <code>None</code>.
